@@ -18,6 +18,13 @@ Shopee Xpress is an online-store analytics case built as my final project for th
 - **793** customers served at a **4-day** average shipping time
 - Sales climbing steadily every year from 2014 to 2017
 
+## At a glance
+
+<div align="center">
+  <img src="insights.svg" alt="Headline metrics and chart" width="100%"/>
+</div>
+
+
 ## Full walkthrough video
 
 ▶️ **[Watch the complete dashboard tour](demo.mp4)**
