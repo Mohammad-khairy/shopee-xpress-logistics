@@ -29,6 +29,14 @@ Shopee Xpress is an online-store analytics case built as my final project for th
 
 ▶️ **[Watch the complete dashboard tour](demo.mp4)**
 
+## The dashboard in motion
+
+<div align="center">
+  <img src="demo.gif" alt="Animated dashboard walkthrough" width="100%"/>
+</div>
+
+*Animated preview of the live dashboard - the full tour is in [demo.mp4](demo.mp4).*
+
 ## The dashboard, page by page
 
 ### 1. Executive Overview — the health check
