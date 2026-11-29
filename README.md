@@ -67,3 +67,9 @@ The closing page joins the commercial and operational lenses: **793 total custom
 ## Built with
 
 Power BI · Power Query for cleaning and shaping · DAX for every measure on these pages · a star-schema data model (fact sales linked to product, customer, location and date dimensions)
+
+## Full case study
+
+The complete 10-page project deck from the INCO championship final project:
+
+📄 **[Open the full case study (PDF)](case-study.pdf)**
