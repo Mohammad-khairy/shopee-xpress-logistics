@@ -72,4 +72,4 @@ Power BI · Power Query for cleaning and shaping · DAX for every measure on the
 
 The complete 10-page project deck from the INCO championship final project:
 
-📄 **[Open the full case study (PDF)](case-study.pdf)**
+📄 **[Open the full case study (PDF)](https://mohammad-khairy.github.io/portfolio/media/38-inco-final-project.pdf)**
